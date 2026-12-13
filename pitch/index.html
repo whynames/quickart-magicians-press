@@ -42,6 +42,18 @@ section.alt{background:var(--bg2)}
 .tag{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(24px,1.4vw + 2.2vmin,54px);line-height:1.2;margin-top:clamp(8px,2vmin,24px)}
 .by{color:var(--gold);margin-top:clamp(18px,4vmin,44px)}
 
+/* cover numbers */
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(14px,2.5vmin,28px) clamp(28px,5vw,80px);margin-top:clamp(22px,5vmin,56px)}
+.stats a{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--ink);text-decoration:none;padding:4px}
+.stats b{font:600 clamp(40px,1.5vw + 4vmin,84px)/1 'Cormorant Garamond',Georgia,serif;color:var(--gold)}
+.stats span{color:var(--muted);text-decoration:underline;text-decoration-color:rgba(227,194,127,.45);text-underline-offset:4px}
+.stats a:hover span{color:var(--ink)}
+
+/* two clips */
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.5vw,40px);margin-top:clamp(20px,4vmin,48px)}
+.pair figure{margin:0}
+.pair figcaption{color:var(--muted);margin-top:10px}
+
 /* text + clip */
 .media{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(20px,4vw,72px);align-items:center}
 .clip{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:#000}
@@ -79,6 +91,7 @@ li::marker{color:var(--gold)}
 .ask .label{color:#5c3f0e}
 .ask .card{background:#ecd29b;border-color:#c9a660;color:#2b2418}
 .ask .note{color:#2b2418;font-size:1em}
+.ask .facts span{color:#5c3f0e}
 
 /* contact */
 .links{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px clamp(16px,2.5vw,40px);margin-top:clamp(20px,4vmin,48px);max-width:900px}
@@ -92,7 +105,7 @@ nav button:hover{background:rgba(236,231,244,.08)}
 
 /* narrow or tall screens: stack everything */
 @media (max-aspect-ratio:1/1),(max-width:760px){
- .media,.cols,.team{grid-template-columns:minmax(0,1fr)}
+ .media,.cols,.team,.pair{grid-template-columns:minmax(0,1fr)}
  .media .clip{order:2}
  .cards{grid-template-columns:minmax(0,1fr)}
  .kinds{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -123,26 +136,26 @@ nav button:hover{background:rgba(236,231,244,.08)}
  <div class="in">
   <img class="logo" src="media/logo.png" alt="QuickArt Magicians">
   <p class="tag">Draw your spells. The better you draw, the stronger they get.</p>
+  <div class="stats">
+   <a href="https://store.steampowered.com/app/5560830/Quick_Art_Magicians/"><b>1,300</b><span>Steam wishlists in 10 days</span></a>
+   <a href="https://www.instagram.com/reel/Dgk_g24iqlL/"><b>366K</b><span>views on one Instagram reel</span></a>
+   <a href="https://www.reddit.com/r/SoloDevelopment/comments/1ydoyrn/in_my_game_you_draw_a_stickman_and_it_comes_alive/"><b>1,700</b><span>upvotes on one Reddit post</span></a>
+  </div>
  </div>
 </section>
 
 <section id="game">
- <div class="in media">
-  <div><p class="label">The game</p><h2>Draw a spell, and it happens</h2>
-  <p class="lead">QuickArt Magicians is a fast-paced multiplayer magic game. There are no spell buttons: you draw the spell, and the game casts what you drew.</p></div>
-  <video class="clip" src="media/1-draw-your-spells.mp4" poster="media/1-draw-your-spells-still.jpg" muted loop playsinline aria-label="Gameplay clip: a player draws a spell and it is cast"></video>
+ <div class="in">
+  <p class="label">The game</p><h2>Draw a spell, and it happens</h2>
+  <p class="lead">QuickArt Magicians is a fast-paced multiplayer magic game. There are no spell buttons: you draw the spell, and the game casts it. Every cast is graded, so a cleaner drawing makes a stronger spell.</p>
+  <div class="pair">
+   <figure><video class="clip" src="media/1-draw-your-spells.mp4" poster="media/1-draw-your-spells-still.jpg" muted loop playsinline aria-label="Gameplay clip: a player draws a spell and it is cast"></video><figcaption>Draw the shape, and the spell is cast</figcaption></figure>
+   <figure><video class="clip" src="media/2-draw-better.mp4" poster="media/2-draw-better-still.jpg" muted loop playsinline aria-label="Gameplay clip: a better drawing makes a stronger spell"></video><figcaption>Draw it better, and it hits harder</figcaption></figure>
+  </div>
  </div>
 </section>
 
-<section class="alt" id="better">
- <div class="in media">
-  <div><p class="label">The hook</p><h2>Draw it better, and it hits harder</h2>
-  <p class="lead">Every cast is graded. A cleaner drawing makes a stronger spell, so players get better by practising, not by grinding.</p></div>
-  <video class="clip" src="media/2-draw-better.mp4" poster="media/2-draw-better-still.jpg" muted loop playsinline aria-label="Gameplay clip: a better drawing makes a stronger spell"></video>
- </div>
-</section>
-
-<section id="spells">
+<section class="alt" id="spells">
  <div class="in">
   <p class="label">Spells</p><h2>Many kinds of spells, all drawn</h2>
   <div class="kinds">
@@ -154,23 +167,11 @@ nav button:hover{background:rgba(236,231,244,.08)}
  </div>
 </section>
 
-<section class="alt" id="action">
+<section id="action">
  <div class="in media">
   <div><p class="label">The feel</p><h2>Fast-paced fights with friends</h2>
   <p class="lead">Matches are quick and loud. Everyone is drawing at once, and the best moments are the ones nobody planned.</p></div>
   <video class="clip" src="media/7-five-vs-five.mp4" poster="media/7-five-vs-five-still.jpg" muted loop playsinline aria-label="Gameplay clip: a team battle with many spells at once"></video>
- </div>
-</section>
-
-<section id="traction">
- <div class="in">
-  <p class="label">Traction</p><h2>People want to play it</h2>
-  <div class="cards">
-   <div class="card"><p class="num">1,300</p><p>Steam wishlists in the first 10 days</p><a href="https://store.steampowered.com/app/5560830/Quick_Art_Magicians/">See the Steam page</a></div>
-   <div class="card"><p class="num">366K</p><p>views, 17.5K likes and 1.8K shares on one Instagram reel</p><a href="https://www.instagram.com/reel/Dgk_g24iqlL/">Watch the reel</a></div>
-   <div class="card"><p class="num">1,700</p><p>upvotes on one Reddit post in r/SoloDevelopment</p><a href="https://www.reddit.com/r/SoloDevelopment/comments/1ydoyrn/in_my_game_you_draw_a_stickman_and_it_comes_alive/">See the post</a></div>
-  </div>
-  <p class="note">Six more Instagram reels passed 39K views in the last three weeks. Steam page live since 30 Nov 2026. Reach was mostly organic.</p>
  </div>
 </section>
 
@@ -186,29 +187,14 @@ nav button:hover{background:rgba(236,231,244,.08)}
  </div>
 </section>
 
-<section id="status">
- <div class="in">
-  <p class="label">Where it stands</p><h2>Playable today, close to release</h2>
-  <div class="cols">
-   <div class="card"><h3>Done</h3><ul><li>Drawing-to-spell system, graded casts</li><li>Summons, terrain, paths and attacks</li><li>Multiplayer, co-op and single-player</li><li>Steam page, trailer and press kit</li></ul></div>
-   <div class="card"><h3>Next</h3><ul><li>Polish and balancing</li><li>More spells and maps</li><li>A detailed playtest</li></ul></div>
-  </div>
-  <div class="facts">
-   <p><span>Platform</span>PC (Steam)</p>
-   <p><span>Target release</span>Q1 2027, open to moving it</p>
-   <p><span>Modes</span>Online, 1v1 to 5v5</p>
-  </div>
- </div>
-</section>
-
-<section class="alt" id="team">
+<section id="team">
  <div class="in">
   <p class="label">The team</p><h2>Made by one person</h2>
   <div class="team">
    <img src="media/icon.png" alt="QuickArt Magicians game icon">
    <div>
     <p>I’m Botan, and I make QuickArt Magicians on my own.</p>
-    <p>My amateur videos got a lot of attention on social media and proved there is real interest in the game.</p>
+    <p>My amateur videos got a lot of attention on social media and proved there is real interest in the game. Besides the reel above, six more Instagram reels passed 39K views in the last three weeks, mostly organically.</p>
     <p>A small team keeps costs low, so support goes straight into the game and its launch.</p>
    </div>
   </div>
@@ -217,12 +203,16 @@ nav button:hover{background:rgba(236,231,244,.08)}
 
 <section class="ask" id="ask">
  <div class="in">
-  <p class="label">What I’m looking for</p><h2>Development funding and marketing support</h2>
+  <p class="label">Where it stands</p><h2>Playable today. Looking for development funding and marketing support.</h2>
   <div class="cols">
-   <div class="card"><h3>Development budget</h3><p>To finish the game properly: more content, polish and testing before launch.</p></div>
+   <div class="card"><h3>Development budget</h3><p>To finish the game properly: polish and balancing, more spells and maps, and a detailed playtest.</p></div>
    <div class="card"><h3>Marketing support</h3><p>To turn the social media reach into a strong launch: press, creators and festivals.</p></div>
   </div>
-  <p class="note">I’m open to moving the release date if it means a better launch.</p>
+  <div class="facts">
+   <p><span>Platform</span>PC (Steam)</p>
+   <p><span>Target release</span>Q1 2027, open to moving it for a better launch</p>
+   <p><span>Modes</span>Online 1v1 to 5v5, co-op, single-player</p>
+  </div>
  </div>
 </section>
 
@@ -241,7 +231,7 @@ nav button:hover{background:rgba(236,231,244,.08)}
 </section>
 
 <nav aria-label="Slides">
- <span id="pos">1 / 11</span>
+ <span id="pos">1 / 8</span>
  <button id="prev" aria-label="Previous section">↑</button>
  <button id="next" aria-label="Next section">↓</button>
 </nav>
