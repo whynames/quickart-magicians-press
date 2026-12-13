@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="QuickArt Magicians: a fast-paced multiplayer magic game where you draw your spells.">
+<meta property="og:title" content="QuickArt Magicians">
+<meta property="og:description" content="Draw your spells. The better you draw, the stronger they get.">
+<meta property="og:image" content="https://press.quickartgames.com/pitch/media/1-draw-your-spells-still.jpg">
+<title>QuickArt Magicians pitch</title>
+<meta name="claude:search" content="A publisher pitch for QuickArt Magicians, a fast-paced multiplayer magic game where players draw their spells. Full-screen sections with gameplay clips, traction numbers, comparable games, the game's status and the funding ask. Dark night theme with gold headings; works as a scrolling page on phones and as slides on wide screens.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lexend:wght@300;400;500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#070c13;--bg2:#110f22;--ink:#ece7f4;--muted:#b3adc9;--dim:#8f89a8;--gold:#e3c27f;--line:#2a2540;--card:rgba(236,231,244,.05)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 clamp(16px,.55vw + 1.1vmin,23px)/1.5 'Lexend','Segoe UI',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,2.2vw + 3vmin,78px)}
+h3{font-size:clamp(26px,1.2vw + 1.8vmin,46px)}
+p{margin:0}
+a{color:var(--gold);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+img,video{max-width:100%;display:block}
+
+section{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;scroll-snap-align:start;overflow:hidden;
+ padding:clamp(28px,7vmin,112px) max(5vw,16px,env(safe-area-inset-right,0px)) clamp(28px,7vmin,112px) max(5vw,16px,env(safe-area-inset-left,0px))}
+section.alt{background:var(--bg2)}
+.in{width:100%;max-width:1480px;margin:0 auto}
+.label{color:var(--gold);font-weight:400;margin-bottom:clamp(10px,1.6vmin,20px)}
+.lead{color:var(--muted);margin-top:clamp(14px,2.4vmin,32px);max-width:36em}
+
+/* full-bleed clip behind text */
+.bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.veil{position:absolute;inset:0;background:rgba(7,12,19,.78)}
+.cover .in,.end .in{position:relative}
+.cover{text-align:center;align-items:center}
+.cover .logo{width:min(780px,86vw,74vmin);margin:0 auto}
+.tag{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(24px,1.4vw + 2.2vmin,54px);line-height:1.2;margin-top:clamp(8px,2vmin,24px)}
+.by{color:var(--gold);margin-top:clamp(18px,4vmin,44px)}
+
+/* text + clip */
+.media{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(20px,4vw,72px);align-items:center}
+.clip{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:#000}
+
+/* spells */
+.kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,32px);margin-top:clamp(20px,4vmin,56px)}
+.kinds figure{margin:0}
+.kinds img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.kinds figcaption{font:600 clamp(22px,1vw + 1.6vmin,40px)/1.1 'Cormorant Garamond',Georgia,serif;margin-top:12px}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,32px);margin-top:clamp(20px,4.5vmin,64px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vmin,44px);display:flex;flex-direction:column;gap:clamp(6px,1.2vmin,14px)}
+.num{font:600 clamp(48px,3vw + 5vmin,128px)/1 'Cormorant Garamond',Georgia,serif;color:var(--gold)}
+.mid{font:600 clamp(40px,2vw + 4vmin,84px)/1 'Cormorant Garamond',Georgia,serif;color:var(--gold)}
+.card .sub{color:var(--muted)}
+.card a{margin-top:auto;padding-top:8px}
+.note{color:var(--dim);margin-top:clamp(16px,3vmin,40px);font-size:.85em}
+
+/* status */
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,32px);margin-top:clamp(20px,4vmin,48px)}
+ul{margin:10px 0 0;padding-left:1.2em}
+li{margin:.25em 0}
+li::marker{color:var(--gold)}
+.facts{display:flex;flex-wrap:wrap;gap:clamp(16px,2vw,40px) clamp(24px,4vw,72px);margin-top:clamp(20px,4vmin,48px)}
+.facts span{display:block;color:var(--dim);font-size:.85em}
+
+/* team */
+.team{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,72px);align-items:center;margin-top:clamp(20px,4vmin,48px)}
+.team img{width:clamp(120px,24vmin,340px)}
+.team p+p{margin-top:1em}
+
+/* ask */
+.ask{background:var(--gold);color:#14111f}
+.ask .label{color:#5c3f0e}
+.ask .card{background:#ecd29b;border-color:#c9a660;color:#2b2418}
+.ask .note{color:#2b2418;font-size:1em}
+
+/* contact */
+.links{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px clamp(16px,2.5vw,40px);margin-top:clamp(20px,4vmin,48px);max-width:900px}
+.links span{color:var(--gold)}
+.links a{color:var(--ink);overflow-wrap:anywhere}
+
+/* nav */
+nav{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:6px;z-index:5;background:rgba(7,12,19,.7);border:1px solid var(--line);border-radius:999px;padding:4px 4px 4px 14px;font-size:14px;color:var(--muted)}
+nav button{width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+nav button:hover{background:rgba(236,231,244,.08)}
+
+/* narrow or tall screens: stack everything */
+@media (max-aspect-ratio:1/1),(max-width:760px){
+ .media,.cols,.team{grid-template-columns:minmax(0,1fr)}
+ .media .clip{order:2}
+ .cards{grid-template-columns:minmax(0,1fr)}
+ .kinds{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .team img{width:clamp(96px,22vw,200px)}
+ html{scroll-snap-type:none}
+ section{min-height:auto;padding-block:clamp(48px,9vw,96px)}
+ .cover{min-height:100svh}
+ .end{min-height:80svh}
+ nav{display:none}
+}
+/* short landscape screens (phone sideways) */
+@media (orientation:landscape) and (max-height:520px){
+ section{padding-block:20px;min-height:auto}
+ .cover{min-height:100svh}
+ .cards .card{padding:14px}
+ .kinds img{aspect-ratio:16/9}
+ html{scroll-snap-type:none}
+ nav{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<section class="cover" id="cover">
+ <video class="bgv" src="media/1-draw-your-spells.mp4" poster="media/1-draw-your-spells-still.jpg" muted loop playsinline autoplay aria-label="Gameplay clip: a player draws a star and it becomes a spell"></video>
+ <div class="veil"></div>
+ <div class="in">
+  <img class="logo" src="media/logo.png" alt="QuickArt Magicians">
+  <p class="tag">Draw your spells. The better you draw, the stronger they get.</p>
+ </div>
+</section>
+
+<section id="game">
+ <div class="in media">
+  <div><p class="label">The game</p><h2>Draw a spell, and it happens</h2>
+  <p class="lead">QuickArt Magicians is a fast-paced multiplayer magic game. There are no spell buttons: you draw the spell, and the game casts what you drew.</p></div>
+  <video class="clip" src="media/1-draw-your-spells.mp4" poster="media/1-draw-your-spells-still.jpg" muted loop playsinline aria-label="Gameplay clip: a player draws a spell and it is cast"></video>
+ </div>
+</section>
+
+<section class="alt" id="better">
+ <div class="in media">
+  <div><p class="label">The hook</p><h2>Draw it better, and it hits harder</h2>
+  <p class="lead">Every cast is graded. A cleaner drawing makes a stronger spell, so players get better by practising, not by grinding.</p></div>
+  <video class="clip" src="media/2-draw-better.mp4" poster="media/2-draw-better-still.jpg" muted loop playsinline aria-label="Gameplay clip: a better drawing makes a stronger spell"></video>
+ </div>
+</section>
+
+<section id="spells">
+ <div class="in">
+  <p class="label">Spells</p><h2>Many kinds of spells, all drawn</h2>
+  <div class="kinds">
+   <figure><img src="media/shot-08-serpent-first-person.jpg" alt="A summoned serpent following the line the player drew"><figcaption>Summons</figcaption></figure>
+   <figure><img src="media/shot-09-rift.jpg" alt="A drawn line splits the ground open"><figcaption>Terraforming</figcaption></figure>
+   <figure><img src="media/shot-02-path-of-fire.jpg" alt="A path of fire following the line the player drew"><figcaption>Paths you draw</figcaption></figure>
+   <figure><img src="media/shot-10-lightning-strike.jpg" alt="A lightning strike hitting the ground"><figcaption>Attacks</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="action">
+ <div class="in media">
+  <div><p class="label">The feel</p><h2>Fast-paced fights with friends</h2>
+  <p class="lead">Matches are quick and loud. Everyone is drawing at once, and the best moments are the ones nobody planned.</p></div>
+  <video class="clip" src="media/7-five-vs-five.mp4" poster="media/7-five-vs-five-still.jpg" muted loop playsinline aria-label="Gameplay clip: a team battle with many spells at once"></video>
+ </div>
+</section>
+
+<section id="traction">
+ <div class="in">
+  <p class="label">Traction</p><h2>People want to play it</h2>
+  <div class="cards">
+   <div class="card"><p class="num">1,300</p><p>Steam wishlists in the first 10 days</p><a href="https://store.steampowered.com/app/5560830/Quick_Art_Magicians/">See the Steam page</a></div>
+   <div class="card"><p class="num">366K</p><p>views, 17.5K likes and 1.8K shares on one Instagram reel</p><a href="https://www.instagram.com/reel/Dgk_g24iqlL/">Watch the reel</a></div>
+   <div class="card"><p class="num">1,700</p><p>upvotes on one Reddit post in r/SoloDevelopment</p><a href="https://www.reddit.com/r/SoloDevelopment/comments/1ydoyrn/in_my_game_you_draw_a_stickman_and_it_comes_alive/">See the post</a></div>
+  </div>
+  <p class="note">Six more Instagram reels passed 39K views in the last three weeks. Steam page live since 30 Nov 2026. Reach was mostly organic.</p>
+ </div>
+</section>
+
+<section class="alt" id="market">
+ <div class="in">
+  <p class="label">The market</p><h2>Fast, chaotic magic games sell</h2>
+  <div class="cards">
+   <div class="card"><h3>Magicka</h3><p class="mid">1.3M</p><p>copies in its first year</p><p class="sub">Chaotic co-op spellcasting</p></div>
+   <div class="card"><h3>Mage Arena</h3><p class="mid">719K</p><p>copies in its launch month, at $2.99</p><p class="sub">Magic duels that went viral in 2025</p></div>
+   <div class="card"><h3>Wizard of Legend</h3><p class="mid">500K</p><p>copies in about two months</p><p class="sub">Fast-paced spell combat, co-op and versus</p></div>
+  </div>
+  <p class="note">Sources: Paradox Interactive (Jan 2012); GameDiscoverCo (July 2025); Contingent99 and Humble Bundle (July 2018). The Mage Arena figure is a third-party estimate.</p>
+ </div>
+</section>
+
+<section id="status">
+ <div class="in">
+  <p class="label">Where it stands</p><h2>Playable today, close to release</h2>
+  <div class="cols">
+   <div class="card"><h3>Done</h3><ul><li>Drawing-to-spell system, graded casts</li><li>Summons, terrain, paths and attacks</li><li>Multiplayer, co-op and single-player</li><li>Steam page, trailer and press kit</li></ul></div>
+   <div class="card"><h3>Next</h3><ul><li>Polish and balancing</li><li>More spells and maps</li><li>A detailed playtest</li></ul></div>
+  </div>
+  <div class="facts">
+   <p><span>Platform</span>PC (Steam)</p>
+   <p><span>Target release</span>Q1 2027, open to moving it</p>
+   <p><span>Modes</span>Online, 1v1 to 5v5</p>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="team">
+ <div class="in">
+  <p class="label">The team</p><h2>Made by one person</h2>
+  <div class="team">
+   <img src="media/icon.png" alt="QuickArt Magicians game icon">
+   <div>
+    <p>I’m Botan, and I make QuickArt Magicians on my own.</p>
+    <p>My amateur videos got a lot of attention on social media and proved there is real interest in the game.</p>
+    <p>A small team keeps costs low, so support goes straight into the game and its launch.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="ask" id="ask">
+ <div class="in">
+  <p class="label">What I’m looking for</p><h2>Development funding and marketing support</h2>
+  <div class="cols">
+   <div class="card"><h3>Development budget</h3><p>To finish the game properly: more content, polish and testing before launch.</p></div>
+   <div class="card"><h3>Marketing support</h3><p>To turn the social media reach into a strong launch: press, creators and festivals.</p></div>
+  </div>
+  <p class="note">I’m open to moving the release date if it means a better launch.</p>
+ </div>
+</section>
+
+<section class="end" id="contact">
+ <video class="bgv" src="media/3-draw-where-it-goes.mp4" poster="media/3-draw-where-it-goes-still.jpg" muted loop playsinline aria-label="Gameplay clip: spells following lines the players drew"></video>
+ <div class="veil"></div>
+ <div class="in">
+  <p class="label">Thank you</p><h2>Let’s talk</h2>
+  <div class="links">
+   <span>Steam</span><a href="https://store.steampowered.com/app/5560830/Quick_Art_Magicians/">Store page and trailer</a>
+   <span>Press kit</span><a href="https://press.quickartgames.com">press.quickartgames.com</a>
+   <span>Instagram</span><a href="https://www.instagram.com/quickartmagicians/">@quickartmagicians</a>
+   <span>Email</span><p>press@quickartgames.com</p>
+  </div>
+ </div>
+</section>
+
+<nav aria-label="Slides">
+ <span id="pos">1 / 11</span>
+ <button id="prev" aria-label="Previous section">↑</button>
+ <button id="next" aria-label="Next section">↓</button>
+</nav>
+
+<script>
+{
+ const secs = [...document.querySelectorAll('section')];
+ const pos = document.getElementById('pos');
+ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let cur = 0;
+ const go = d => { const i = Math.max(0, Math.min(secs.length - 1, cur + d)); secs[i].scrollIntoView({block: 'start'}); };
+ document.getElementById('prev').onclick = () => go(-1);
+ document.getElementById('next').onclick = () => go(1);
+ addEventListener('keydown', e => {
+  if (e.target.closest('input,textarea')) return;
+  if (['ArrowDown','ArrowRight','PageDown',' '].includes(e.key)) { e.preventDefault(); go(1); }
+  if (['ArrowUp','ArrowLeft','PageUp'].includes(e.key)) { e.preventDefault(); go(-1); }
+ });
+ const seen = new IntersectionObserver(es => {
+  for (const e of es) {
+   const v = e.target.querySelectorAll('video');
+   if (e.isIntersecting) {
+    if (e.intersectionRatio > .5) { cur = secs.indexOf(e.target); pos.textContent = (cur + 1) + ' / ' + secs.length; }
+    if (!still) v.forEach(x => x.play().catch(() => {}));
+   } else v.forEach(x => x.pause());
+  }
+ }, {threshold: [0, .5]});
+ secs.forEach(s => seen.observe(s));
+ if (still) document.querySelectorAll('video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+}
+</script>
+</body>
+</html>
