@@ -1,0 +1,96 @@
+# QuickArt Magicians
+
+> An online magic party game where you draw your spells. The better you draw, the stronger your magic. Also written "Quick Art Magicians" (Steam's spelling).
+
+QuickArt Magicians is a multiplayer party game where every spell is drawn by hand. There are no spell buttons: draw the shape, and the magic happens. Draw it bigger and cleaner, and the spell hits harder. Draw a path, and your spell follows it.
+
+Your hand is your spell book. A line becomes a path of fire. A zigzag becomes lightning. A star lights up the sky. Big, clean drawings make strong spells. A rushed drawing can backfire on you.
+
+Matches go from 1v1 up to 5v5. Two houses, everyone drawing at once. Most spells are common, some are rare. Some spells are just for fun with friends. Between matches, make your own magician and your own wand, draw a broom and fly anywhere on the map.
+
+## Facts
+
+- Game: QuickArt Magicians
+- Genre: Multiplayer magic party game
+- Developer: Botan
+- Publisher: QuickArtGames
+- Release: Q1 2027
+- Platform: PC · Steam
+- Modes: 1v1 to 5v5 online
+- Languages: English
+- Steam: https://store.steampowered.com/app/5560830/Quick_Art_Magicians/
+- Instagram: https://www.instagram.com/quickartmagicians/
+- Press contact: press@quickartgames.com
+- Press kit: https://press.quickartgames.com/
+
+## What the gameplay loops show
+
+- Draw your spells
+- Draw better
+- Draw where it goes
+- Inks
+- Silly spells
+- Take to the sky
+- Five vs five
+- Dress up
+- Dragons
+
+## FAQ
+
+### What is QuickArt Magicians?
+An online multiplayer magic party game for PC where you draw your spells by hand. The better you draw, the stronger the spell.
+
+### How do spells work?
+There are no spell buttons. You draw a shape and it becomes a spell. Bigger, cleaner drawings make stronger spells, and some spells follow the path you draw.
+
+### When does it come out?
+Q1 2027, on Steam.
+
+### Which platforms?
+PC, on Steam. Wishlist: https://store.steampowered.com/app/5560830/Quick_Art_Magicians/
+
+### How many players?
+Online matches from 1v1 up to 5v5. Team size can be anything in between.
+
+### Who makes it?
+Developed by Botan, a solo developer. Published by QuickArtGames.
+
+### Can I stream it or make videos?
+Yes. Streaming, recorded and monetized videos on YouTube, Twitch, TikTok and similar sites are welcome, no need to ask. Use the trailer as it is: its music is licensed and must not be used on its own.
+
+### How do I get a Steam key or an interview?
+Write to press@quickartgames.com.
+
+### Is it "QuickArt Magicians" or "Quick Art Magicians"?
+The game is QuickArt Magicians. The Steam store page spells it Quick Art Magicians. Both are the same game.
+
+## Press kit files
+
+- [Press kit page](https://press.quickartgames.com/): trailer, fact sheet, gameplay loops, screenshots, logos and key art
+- [Full press kit zip](https://github.com/whynames/quickart-magicians-press/releases/download/kit/QuickArt-Magicians-PressKit.zip)
+- [Fact sheet, markdown](https://github.com/whynames/quickart-magicians-press/releases/download/kit/QuickArt-Magicians-fact-sheet.md)
+- [Trailer, 52 s, web copy](https://press.quickartgames.com/media/trailer.mp4)
+- [Steam store page](https://store.steampowered.com/app/5560830/Quick_Art_Magicians/)
+
+## Screenshots
+
+- [draw a dragon](https://press.quickartgames.com/media/shots/QuickArt-Magicians-01-draw-a-dragon-1920.jpg)
+- [path of fire](https://press.quickartgames.com/media/shots/QuickArt-Magicians-02-path-of-fire-1920.jpg)
+- [star drawn over the castle](https://press.quickartgames.com/media/shots/QuickArt-Magicians-03-star-drawn-over-the-castle-1920.jpg)
+- [ice wall](https://press.quickartgames.com/media/shots/QuickArt-Magicians-04-ice-wall-1920.jpg)
+- [lightning line](https://press.quickartgames.com/media/shots/QuickArt-Magicians-05-lightning-line-1920.jpg)
+- [perfect cast](https://press.quickartgames.com/media/shots/QuickArt-Magicians-06-perfect-cast-1920.jpg)
+- [fire trail](https://press.quickartgames.com/media/shots/QuickArt-Magicians-07-fire-trail-1920.jpg)
+- [serpent first person](https://press.quickartgames.com/media/shots/QuickArt-Magicians-08-serpent-first-person-1920.jpg)
+- [rift](https://press.quickartgames.com/media/shots/QuickArt-Magicians-09-rift-1920.jpg)
+- [lightning strike](https://press.quickartgames.com/media/shots/QuickArt-Magicians-10-lightning-strike-1920.jpg)
+- [battle](https://press.quickartgames.com/media/shots/QuickArt-Magicians-11-battle-1920.jpg)
+- [ice dragon hatch](https://press.quickartgames.com/media/shots/QuickArt-Magicians-12-ice-dragon-hatch-1920.jpg)
+- [dragon at night](https://press.quickartgames.com/media/shots/QuickArt-Magicians-13-dragon-at-night-1920.jpg)
+- [flying through the great hall](https://press.quickartgames.com/media/shots/QuickArt-Magicians-14-flying-through-the-great-hall-1920.jpg)
+- [spell classroom](https://press.quickartgames.com/media/shots/QuickArt-Magicians-15-spell-classroom-1920.jpg)
+- [dress up](https://press.quickartgames.com/media/shots/QuickArt-Magicians-16-dress-up-1920.jpg)
+
+## Optional
+
+- Streaming and monetized videos are welcome, no need to ask.

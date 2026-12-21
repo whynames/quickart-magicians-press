@@ -237,3 +237,12 @@ footer { position: relative; z-index: 1; margin-top: 150px; padding: 60px 20px 7
 	html { scroll-behavior: auto; }
 	.wand .line, .wand .spark { transition: none; }
 }
+
+/* ---------- "More about the game": collapsed long description (kept in the HTML for search engines) */
+.more { margin: 0 0 18px; max-width: 52ch; }
+.more summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--gold); letter-spacing: 0.02em; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::before { content: ''; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(-45deg); transition: transform 0.2s; }
+.more[open] summary::before { transform: rotate(45deg); }
+.more summary:hover { color: var(--gold-hi); }
+.more p { margin: 14px 0 0; font-size: 15px; line-height: 1.65; color: #cfc9dc; }

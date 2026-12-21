@@ -1,0 +1,6 @@
+# Search engines and AI assistants are welcome on the press kit.
+User-agent: *
+Allow: /
+Disallow: /pitch/
+
+Sitemap: https://press.quickartgames.com/sitemap.xml
